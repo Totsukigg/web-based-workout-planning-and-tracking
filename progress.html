@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Progress</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>Workout Progress Analytics</h2>
+
+  <div id="progressData"></div>
+
+  <!-- Progress Bar -->
+  <div class="progress-container">
+    <div class="progress-bar" id="progressBar"></div>
+  </div>
+  <p>Completion Rate: <span id="percent">0%</span></p>
+
+  <h3>Workout Statistics</h3>
+  <canvas id="statsChart"></canvas>
+
+  <h3>🔥 Current Streak</h3>
+  <p id="streakDisplay">0 Days</p>
+
+  <button onclick="goBack()">Back to Dashboard</button>
+</div>
+
+<script src="js/progress.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</body>
+</html>

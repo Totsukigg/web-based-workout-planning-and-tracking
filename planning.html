@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Workout Planning</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>Create Workout Plan</h2>
+
+  <input type="text" id="workoutName" placeholder="Workout Name">
+  <input type="text" id="exercises" placeholder="Exercises">
+  <input type="number" id="sets" placeholder="Sets">
+  <input type="number" id="reps" placeholder="Reps">
+  <input type="text" id="schedule" placeholder="Schedule (e.g. Monday)">
+  
+  <button onclick="saveWorkout()">Save Workout</button>
+  <button onclick="goBack()">Back to Dashboard</button>
+
+  <p id="message"></p>
+</div>
+
+<script src="js/planning.js"></script>
+</body>
+</html>

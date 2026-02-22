@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Workout Tracking</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<h2>Track Workout</h2>
+
+<div class="filter-buttons">
+  <button onclick="setFilter('all')" id="allBtn">All</button>
+  <button onclick="setFilter('Not Done')" id="pendingBtn">Pending</button>
+  <button onclick="setFilter('Done')" id="doneBtn">Done</button>
+  <button onclick="setFilter('Skipped')" id="skippedBtn">Skipped</button>
+</div>
+
+<div id="workoutList"></div>
+
+<button onclick="goBack()">Back to Dashboard</button>
+
+<script src="js/tracking.js"></script>
+</body>
+</html>
